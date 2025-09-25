@@ -1,0 +1,18 @@
+1. Function is a set of stastements which can be performed to
+ the a specific task .
+2. The Main motto of using from to usde code reusability . 
+3 . If You Are Creating a Function if you don't call the function then  function dose nothing . 
+
+Rules for creating a function :
+
+4. Return Keyword:
+    This Keyword can be used in the function to send the
+    place where value  function   is called .
+
+
+ - insert this return keyword use in the function itself 
+where we are creating a function as well as whatever the value which we are calling the function . i mean let me give 
+you the clear picture.
+
+
+
